@@ -16,4 +16,4 @@ jobs:
         python-version: "3.12"
     
     - name: Validar sintaxis Python
-      run: python -m py_compile precios.py
+      run: python -m py_compile precio.py
